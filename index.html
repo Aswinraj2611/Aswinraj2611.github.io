@@ -7,10 +7,16 @@
 <meta name="description" content="Aswinraj P is a software developer in Chennai who builds web applications and supports the people who use them.">
 <meta property="og:title" content="Aswinraj P | Software Developer">
 <meta property="og:description" content="I build web apps and support the people who use them.">
+<meta name="theme-color" content="#0e1830">
+<link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="icon.svg">
 <link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports": {"three": "./vendor/three.module.min.js"}}</script>
+<script type="module" src="scene.js"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
+<canvas id="scene" aria-hidden="true"></canvas>
 <header class="wrap top">
   <a class="name" href="#main">Aswinraj P</a>
   <nav aria-label="Main">
@@ -26,14 +32,14 @@
     <div class="wrap hero-grid">
       <div>
         <h1>I build web apps and support the people who use them.</h1>
-        <p class="lead">I am a software developer in Chennai with a degree in Computer Science. I freelance for clients, and in 2026 I founded and ran a small startup, Ascope Tech.</p>
+        <p class="lead">I am a software developer in Chennai with a degree in Computer Science. I do web development, application development and digital marketing for clients, and in 2026 I founded and ran a small startup, Ascope Tech.</p>
         <p class="actions">
           <a class="button" href="mailto:aswinrajp@zohomail.in">Email me</a>
           <a class="button quiet" href="https://github.com/Aswinraj2611">GitHub</a>
           <a class="button quiet" href="https://www.linkedin.com/in/aswinraj-p-322251394">LinkedIn</a>
         </p>
       </div>
-      <img class="photo" src="images/aswinraj.jpg" width="640" height="640" alt="Aswinraj P">
+      <div class="stage photo" data-model="photo"><img src="images/aswinraj.jpg" width="640" height="640" alt="Aswinraj P"></div>
     </div>
   </section>
 
@@ -41,7 +47,7 @@
     <h2>Projects</h2>
 
     <article class="project">
-      <img src="images/support-desk.jpg" width="1211" height="640" alt="Support Desk ticket list with severity, category, status and reply time for four tickets">
+      <div class="stage" data-model="laptop" data-side="1" data-fill="#ffffff"><img src="images/support-desk.jpg" width="1211" height="640" alt="Support Desk ticket list with severity, category, status and reply time for four tickets"></div>
       <div>
         <h3>Support Desk</h3>
         <p>A web app for technical support teams. It reads the error log or browser recording that comes with a ticket, suggests a likely cause and escalates what engineering has to fix.</p>
@@ -57,7 +63,7 @@
     </article>
 
     <article class="project">
-      <img src="images/code-evaluator.jpg" width="1190" height="630" loading="lazy" alt="Code Evaluator report that ranks eight submissions by score, cases passed and time">
+      <div class="stage" data-model="laptop" data-side="-1" data-fill="#ffffff"><img src="images/code-evaluator.jpg" width="1190" height="630" loading="lazy" alt="Code Evaluator report that ranks eight submissions by score, cases passed and time"></div>
       <div>
         <h3>Code Evaluator</h3>
         <p>A command-line tool that runs Python submissions against test cases, scores each one out of 100 and ranks them.</p>
@@ -72,7 +78,7 @@
     </article>
 
     <article class="project">
-      <img src="images/content-planner.jpg" width="968" height="660" loading="lazy" alt="Content Planner calendar for December 2026 with planned videos">
+      <div class="stage" data-model="laptop" data-side="1" data-fill="#f1f3f5"><img src="images/content-planner.jpg" width="968" height="660" loading="lazy" alt="Content Planner calendar for December 2026 with planned videos"></div>
       <div>
         <h3>Content Planner</h3>
         <p>A web app that plans social media videos from idea to posted, on a board and a calendar.</p>
@@ -115,6 +121,7 @@
 
   <section id="skills" class="wrap">
     <h2>Skills</h2>
+    <div class="stage keyboard" data-model="keyboard"></div>
     <dl>
       <div><dt>Languages</dt><dd>Python, Java, JavaScript, SQL</dd></div>
       <div><dt>Web</dt><dd>HTML, CSS, React, Node.js, Flask, REST APIs</dd></div>
